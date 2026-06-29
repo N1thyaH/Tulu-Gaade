@@ -1,0 +1,37 @@
+[
+  {
+    "sl_no": 1,
+    "gaade": "ಅಂಗಾರ",
+    "literal_meaning": "Charcoal/Coal",
+    "inner_meaning": "The darkness or blackness that comes from burning, symbolizing transformation through fire",
+    "voice": "audio/angara.mp3"
+  },
+  {
+    "sl_no": 2,
+    "gaade": "ಬೆಳಗು",
+    "literal_meaning": "Light/Brightness",
+    "inner_meaning": "Enlightenment and clarity, representing knowledge and awareness",
+    "voice": "audio/belagu.mp3"
+  },
+  {
+    "sl_no": 3,
+    "gaade": "ನೀರು",
+    "literal_meaning": "Water",
+    "inner_meaning": "Purity and flow, representing life force and adaptability",
+    "voice": "audio/neeru.mp3"
+  },
+  {
+    "sl_no": 4,
+    "gaade": "ಭೂಮಿ",
+    "literal_meaning": "Earth",
+    "inner_meaning": "Stability and grounding, representing foundation and sustenance",
+    "voice": "audio/bhoomi.mp3"
+  },
+  {
+    "sl_no": 5,
+    "gaade": "ಗಾಳಿ",
+    "literal_meaning": "Wind/Air",
+    "inner_meaning": "Movement and freedom, representing the intangible forces of change",
+    "voice": "audio/gaali.mp3"
+  }
+]
